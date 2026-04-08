@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="3W Consult — Cabinet de conseil et de formation spécialisé en gestion d'entreprise, contrôle de gestion et performance organisationnelle à Madagascar." />
+    <title>3W Consult — Conseil & Formation Professionnelle</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="logo/logo.png" />
+
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="navbar__inner">
+
+                <!-- Logo -->
+                <a href="#hero" class="navbar__logo">
+                    <img src="images/logo.png" alt="3W Consult Logo" />
+                </a>
+
+                <!-- Menu links -->
+                <ul class="navbar__menu">
+                    <li><a href="#hero" data-i18n="nav_home">Accueil</a></li>
+                    <li><a href="#services" data-i18n="nav_services">Services</a></li>
+                    <li><a href="#about" data-i18n="nav_about">À propos</a></li>
+                    <li><a href="#formations" data-i18n="nav_formations">Formations</a></li>
+                    <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+                </ul>
+                <div class="navbar__right">
+
+                    <!-- Theme -->
+                    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Activer le theme sombre" title="Theme">
+                        <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+                            <circle cx="12" cy="12" r="4"></circle>
+                            <path d="M12 2v2.2M12 19.8V22M4.9 4.9l1.5 1.5M17.6 17.6l1.5 1.5M2 12h2.2M19.8 12H22M4.9 19.1l1.5-1.5M17.6 6.4l1.5-1.5"></path>
+                        </svg>
+                        <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21 14.3A8.5 8.5 0 1 1 9.7 3a7 7 0 1 0 11.3 11.3z"></path>
+                        </svg>
+                    </button>
+
+                    <!-- Language-->
+                    <div class="navbar__lang">
+                        <select id="lang" title="Changer la langue">
+            <option value="fr">FRS</option>
+            <option value="en">ENG</option>
+            <option value="mg">MLG</option>
+          </select>
+                    </div>
+
+                    <!-- rendez vous -->
+                    <a href="#contact" class="btn btn-primary" style="display:none;" id="nav-cta-btn">
+                        <data-i18n="nav_cta">Prendre RDV</data-i18n>
+                    </a>
+
+                </div>
+
+                <!-- Hamburger -->
+                <button class="navbar__toggle" id="menu-toggle" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- hero -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero__grid">
+
+                <!-- Content -->
+                <div class="hero__content">
+                    <h1 class="hero__title">
+                        <span data-i18n="hero_title">Votre partenaire pour</span>
+                        <strong data-i18n="hero_title_accent">l'excellence professionnelle</strong>
+                    </h1>
+
+                    <p class="hero__desc" data-i18n="hero_desc">
+                        3W Consult vous accompagne dans la maîtrise de la gestion d'entreprise, le contrôle de gestion et la performance organisationnelle.
+                    </p>
+
+                    <div class="hero__cta">
+                        <a href="#formations" class="btn btn-primary" data-i18n="hero_btn_primary">Découvrir nos formations</a>
+                        <a href="#contact" class="btn btn-outline" data-i18n="hero_btn_outline">Nous contacter</a>
+                    </div>
+
+                    <div class="hero__stats">
+                        <div class="hero__stat">
+                            <div class="num" data-i18n="hero_stat1_num">500+</div>
+                            <div class="lbl" data-i18n="hero_stat1_lbl">Entreprises formées</div>
+                        </div>
+                        <div class="hero__stat">
+                            <div class="num" data-i18n="hero_stat2_num">15+</div>
+                            <div class="lbl" data-i18n="hero_stat2_lbl">Ans d'expérience</div>
+                        </div>
+                        <div class="hero__stat">
+                            <div class="num" data-i18n="hero_stat3_num">98%</div>
+                            <div class="lbl" data-i18n="hero_stat3_lbl">Satisfaction client</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- about -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="about__grid">
+
+                <div class="about__image" data-reveal>
+                    <img src="images/formation.jpg" alt="L'équipe 3W Consult en formation" />
+                </div>
+
+                <div class="about__content" data-reveal data-delay="150">
+                    <span class="section-label" data-i18n="about_label">À propos de nous</span>
+                    <h2 data-i18n="about_title">Experts en transformation organisationnelle</h2>
+                    <p data-i18n="about_p1">3W Consult est un cabinet de conseil et de formation spécialisé dans la gestion d'entreprise, le contrôle de gestion et l'optimisation des performances organisationnelles.</p>
+                    <p data-i18n="about_p2">Depuis plus de 15 ans, nous accompagnons les dirigeants, managers et professionnels à développer leurs compétences et à atteindre leurs objectifs stratégiques.</p>
+
+                    <div class="about__features">
+                        <div class="about__feature">
+                            <div class="check">✓</div>
+                            <p data-i18n="about_f1">Approche personnalisée adaptée à chaque entreprise</p>
+                        </div>
+                        <div class="about__feature">
+                            <div class="check">✓</div>
+                            <p data-i18n="about_f2">Formateurs experts avec expérience terrain</p>
+                        </div>
+                        <div class="about__feature">
+                            <div class="check">✓</div>
+                            <p data-i18n="about_f3">Résultats mesurables et durables</p>
+                        </div>
+                        <div class="about__feature">
+                            <div class="check">✓</div>
+                            <p data-i18n="about_f4">Suivi post-formation et accompagnement continu</p>
+                        </div>
+                    </div>
+
+                    <div style="margin-top:2rem;">
+                        <a href="#contact" class="btn btn-secondary" data-i18n="about_btn">En savoir plus</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- formations -->
+    <section class="formations section" id="formations">
+        <div class="container">
+            <div class="formations__header" data-reveal>
+                <span class="section-label" data-i18n="form_label">Nos formations</span>
+                <h2 data-i18n="form_title">Développez vos compétences avec nos programmes</h2>
+                <p data-i18n="form_desc">Des formations certifiantes et sur-mesure conçues pour répondre aux besoins réels du marché.</p>
+            </div>
+
+            <div class="formations__grid">
+
+                <div class="formations__card" data-reveal data-delay="0">
+                    <div class="thumb">
+                        <img src="formations/formation-01.jpeg" alt="Formation professionnelle 1" />
+                        <span class="badge">Présentiel</span>
+                    </div>
+                    <div class="body">
+                        <h3 data-i18n="form1_title">Gescom</h3>
+                        <p data-i18n="form1_desc">Tableaux de bord, budgets et indicateurs KPI pour piloter efficacement votre entreprise.</p>
+                        <div class="meta">
+                            <span> 3 <span data-i18n="form_duration">jours</span></span>
+                            <span> 4.9/5</span>
+                            <div class="formations__actions">
+                                <a href="details.html?id=1" class="btn btn-secondary btn-details">Voir plus</a>
+                                <a href="#contact" class="btn btn-secondary btn-details" data-i18n="nav_cta">Prendre RDV</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="formations__card" data-reveal data-delay="100">
+                    <div class="thumb">
+                        <img src="formations/formation-02.jpeg" alt="Formation professionnelle 2" />
+                        <span class="badge">Hybride</span>
+                    </div>
+                    <div class="body">
+                        <h3 data-i18n="form2_title">Fiscalités</h3>
+                        <p data-i18n="form2_desc">Maîtrisez les coûts, marges et rentabilité pour des décisions financières éclairées.</p>
+                        <div class="meta">
+                            <span> 2 <span data-i18n="form_duration">jours</span></span>
+                            <span> 4.8/5</span>
+                            <div class="formations__actions">
+                                <a href="details.html?id=2" class="btn btn-secondary btn-details">Voir plus</a>
+                                <a href="#contact" class="btn btn-secondary btn-details" data-i18n="nav_cta">Prendre RDV</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="formations__card" data-reveal data-delay="200">
+                    <div class="thumb">
+                        <img src="formations/formation-03.jpeg" alt="Formation professionnelle 3" />
+                        <span class="badge">Présentiel</span>
+                    </div>
+                    <div class="body">
+                        <h3 data-i18n="form3_title">Traitement,Analyse et Visualisationdes données</h3>
+                        <p data-i18n="form3_desc">Planification, gestion des risques et leadership pour mener vos projets à succès.</p>
+                        <div class="meta">
+                            <span> 4 <span data-i18n="form_duration">jours</span></span>
+                            <span> 4.9/5</span>
+                            <div class="formations__actions">
+                                <a href="details.html?id=3" class="btn btn-secondary btn-details">Voir plus</a>
+                                <a href="#contact" class="btn btn-secondary btn-details" data-i18n="nav_cta">Prendre RDV</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="formations__card" data-reveal data-delay="0">
+                    <div class="thumb">
+                        <img src="formations/formation-04.jpeg" alt="Formation professionnelle 4" />
+                        <span class="badge">Présentiel</span>
+                    </div>
+                    <div class="body">
+                        <h3 data-i18n="form4_title">Gestion des ressources humaines</h3>
+                        <p>Programme pratique pour renforcer les competences de vos equipes et ameliorer la performance operationnelle.</p>
+                        <div class="meta">
+                            <span> 3 jours</span>
+                            <span> 4.8/5</span>
+                            <div class="formations__actions">
+                                <a href="details.html?id=4" class="btn btn-secondary btn-details">Voir plus</a>
+                                <a href="#contact" class="btn btn-secondary btn-details">Prendre RDV</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="formations__card" data-reveal data-delay="100">
+                    <div class="thumb">
+                        <img src="formations/formation-05.jpeg" alt="Formation professionnelle 5" />
+                        <span class="badge">Hybride</span>
+                    </div>
+                    <div class="body">
+                        <h3 data-i18n="form5_title">PowerBI</h3>
+                        <p>Accompagnement concret avec etudes de cas pour developper les bonnes pratiques de gestion et de pilotage.</p>
+                        <div class="meta">
+                            <span> 2 jours</span>
+                            <span> 4.9/5</span>
+                            <div class="formations__actions">
+                                <a href="details.html?id=5" class="btn btn-secondary btn-details">Voir plus</a>
+                                <a href="#contact" class="btn btn-secondary btn-details">Prendre RDV</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="formations__card" data-reveal data-delay="200">
+                    <div class="thumb">
+                        <img src="formations/formation-06.jpeg" alt="Formation professionnelle 6" />
+                        <span class="badge">Presentiel</span>
+                    </div>
+                    <div class="body">
+                        <h3 data-i18n="form6_title">Controleur de gestion senior</h3>
+                        <p>Formation orientee resultats pour structurer vos processus et gagner en efficacite dans vos projets.</p>
+                        <div class="meta">
+                            <span> 4 jours</span>
+                            <span> 4.8/5</span>
+                            <div class="formations__actions">
+                                <a href="details.html?id=6" class="btn btn-secondary btn-details">Voir plus</a>
+                                <a href="#contact" class="btn btn-secondary btn-details">Prendre RDV</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="formations__card" data-reveal data-delay="0">
+                    <div class="thumb">
+                        <img src="formations/formation-07.jpeg" alt="Formation professionnelle 7" />
+                        <span class="badge">Présentiel</span>
+                    </div>
+                    <div class="body">
+                        <h3 data-i18n="form7_title">Analyse risque de crédit microfinance </h3>
+                        <p>Approche pas a pas pour monter en competence sur les outils de gestion et de suivi de performance.</p>
+                        <div class="meta">
+                            <span> 3 jours</span>
+                            <span> 4.9/5</span>
+                            <div class="formations__actions">
+                                <a href="details.html?id=7" class="btn btn-secondary btn-details">Voir plus</a>
+                                <a href="#contact" class="btn btn-secondary btn-details">Prendre RDV</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="formations__card" data-reveal data-delay="100">
+                    <div class="thumb">
+                        <img src="formations/formation-08.jpeg" alt="Formation professionnelle 8" />
+                        <span class="badge">Hybride</span>
+                    </div>
+                    <div class="body">
+                        <h3 data-i18n="form8_title">Controleur de gestion senior</h3>
+                        <p>Sessions interactives et exercices pratiques pour ameliorer l'organisation et la prise de decision.</p>
+                        <div class="meta">
+                            <span> 2 jours</span>
+                            <span> 4.7/5</span>
+                            <div class="formations__actions">
+                                <a href="details.html?id=8" class="btn btn-secondary btn-details">Voir plus</a>
+                                <a href="#contact" class="btn btn-secondary btn-details">Prendre RDV</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="formations__card" data-reveal data-delay="200">
+                    <div class="thumb">
+                        <img src="formations/formation-09.jpeg" alt="Formation professionnelle 9" />
+                        <span class="badge">Présentiel</span>
+                    </div>
+                    <div class="body">
+                        <h3 data-i18n="form9_title">Analyse financière pour le crédit bancaire</h3>
+                        <p>Contenus adaptes a votre contexte pour accelerer la montee en competence de vos collaborateurs.</p>
+                        <div class="meta">
+                            <span> 3 jours</span>
+                            <span> 4.8/5</span>
+                            <div class="formations__actions">
+                                <a href="details.html?id=9" class="btn btn-secondary btn-details">Voir plus</a>
+                                <a href="#contact" class="btn btn-secondary btn-details">Prendre RDV</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="formations__card" data-reveal data-delay="0">
+                    <div class="thumb">
+                        <img src="formations/formation-10.jpeg" alt="Formation professionnelle 10" />
+                        <span class="badge">Presentiel</span>
+                    </div>
+                    <div class="body">
+                        <h3 data-i18n="form10_title">Gestionnnaire de banque</h3>
+                        <p>Methodes, outils et bonnes pratiques pour structurer durablement la performance de votre equipe.</p>
+                        <div class="meta">
+                            <span> 4 jours</span>
+                            <span> 4.9/5</span>
+                            <div class="formations__actions">
+                                <a href="details.html?id=10" class="btn btn-secondary btn-details">Voir plus</a>
+                                <a href="#contact" class="btn btn-secondary btn-details">Prendre RDV</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="formations__card" data-reveal data-delay="100">
+                    <div class="thumb">
+                        <img src="formations/formation-11.jpeg" alt="Formation professionnelle 11" />
+                        <span class="badge">Hybride</span>
+                    </div>
+                    <div class="body">
+                        <h3 data-i18n="form11_title">SAGE PAIE</h3>
+                        <p>Parcours operationnel pour consolider les acquis et appliquer immediatement les notions en entreprise.</p>
+                        <div class="meta">
+                            <span> 2 jours</span>
+                            <span> 4.8/5</span>
+                            <div class="formations__actions">
+                                <a href="details.html?id=11" class="btn btn-secondary btn-details">Voir plus</a>
+                                <a href="#contact" class="btn btn-secondary btn-details">Prendre RDV</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="formations__card" data-reveal data-delay="200">
+                    <div class="thumb">
+                        <img src="formations/formation-12.jpeg" alt="Formation professionnelle 12" />
+                        <span class="badge">Présentiel</span>
+                    </div>
+                    <div class="body">
+                        <h3 data-i18n="form12_title">Comptabilité informatisée avec sage 100</h3>
+                        <p>Formation avancee pour optimiser la coordination des equipes et atteindre des objectifs ambitieux.</p>
+                        <div class="meta">
+                            <span> 3 jours</span>
+                            <span> 4.9/5</span>
+                            <div class="formations__actions">
+                                <a href="details.html?id=12" class="btn btn-secondary btn-details">Voir plus</a>
+                                <a href="#contact" class="btn btn-secondary btn-details">Prendre RDV</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div style="text-align:center; margin-top:3rem;" data-reveal>
+                <a href="#contact" class="btn btn-primary" data-i18n="form_btn">Voir toutes les formations</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services section" id="services">
+        <div class="container">
+            <div class="services__header" data-reveal>
+                <span class="section-label" data-i18n="services_label">Nos services</span>
+                <h2 data-i18n="services_title">Des solutions sur-mesure pour votre croissance</h2>
+                <p data-i18n="services_desc">Nous proposons une gamme complète de services pour renforcer vos compétences et optimiser vos performances.</p>
+            </div>
+
+            <div class="services__grid">
+
+                <div class="services__card" data-reveal data-delay="0">
+                    <div class="services__media">
+                        <img src="formations/formation-01.jpeg" alt="Power BI" />
+                    </div>
+                    <h3 data-i18n="svc1_title">Power BI</h3>
+                    <p data-i18n="svc1_desc">Créez des tableaux de bord interactifs et transformez vos données en décisions stratégiques.</p>
+                    <ul class="services__features">
+                        <li>Installation et mise en réseaux</li>
+                        <li>Paramétrages et reprise des données</li>
+                        <li>Mise en service et Accompagnement</li>
+                    </ul>
+                </div>
+
+                <div class="services__card" data-reveal data-delay="80">
+                    <div class="services__media">
+                        <img src="formations/formation-02.jpeg" alt="Sage Compta" />
+                    </div>
+                    <h3 data-i18n="svc2_title">Sage Compta</h3>
+                    <p data-i18n="svc2_desc">Maîtrisez la comptabilité avec Sage: saisie, journaux, états financiers et suivi complet.</p>
+                    <ul class="services__features">
+                        <li>Installation et mise en réseaux</li>
+                        <li>Paramétrages et reprise des données</li>
+                        <li>Mise en service et Accompagnement</li>
+                    </ul>
+                </div>
+
+                <div class="services__card" data-reveal data-delay="160">
+                    <div class="services__media">
+                        <img src="formations/formation-03.jpeg" alt="Sage Paie" />
+                    </div>
+                    <h3 data-i18n="svc3_title">Sage Paie</h3>
+                    <p data-i18n="svc3_desc">Gérez efficacement la paie, les déclarations sociales et les processus RH avec Sage Paie.</p>
+                    <ul class="services__features">
+                        <li>Installation et mise en réseaux</li>
+                        <li>Paramétrages et reprise des données</li>
+                        <li>Mise en service et Accompagnement</li>
+                    </ul>
+                </div>
+
+                <div class="services__card" data-reveal data-delay="240">
+                    <div class="services__media">
+                        <img src="formations/formation-04.jpeg" alt="Gescom" />
+                    </div>
+                    <h3 data-i18n="svc4_title">Gescom</h3>
+                    <p data-i18n="svc4_desc">Pilotez vos ventes, achats, stocks et facturation avec une gestion commerciale claire et performante.</p>
+                    <ul class="services__features">
+                        <li>Installation et mise en réseaux</li>
+                        <li>Paramétrages et reprise des données</li>
+                        <li>Mise en service et Accompagnement</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- témoignages -->
+    <section class="temoignages section" id="temoignages">
+        <div class="container">
+            <div class="temoignages__header" data-reveal>
+                <span class="section-label" data-i18n="test_label">Témoignages</span>
+                <h2 style="color:#fff;" data-i18n="test_title">Ce que disent nos clients</h2>
+            </div>
+
+            <div class="temoignages__grid">
+
+                <div class="temoignages__card" data-reveal data-delay="0">
+                    <div class="stars">★★★★★</div>
+                    <p class="quote" data-i18n="test1_quote">"3W Consult a transformé notre approche du contrôle de gestion. Les formateurs sont exceptionnels et les résultats sont au rendez-vous."</p>
+                    <div class="author">
+                        <div class="avatar">RJ</div>
+                        <div class="info">
+                            <div class="name" data-i18n="test1_name">Rakoto Jean</div>
+                            <div class="role" data-i18n="test1_role">Directeur Financier, SOMIEX</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="temoignages__card" data-reveal data-delay="120">
+                    <div class="stars">★★★★★</div>
+                    <p class="quote" data-i18n="test2_quote">"Une formation très pratique et adaptée à notre réalité. L'équipe 3W Consult est professionnelle et à l'écoute de nos besoins."</p>
+                    <div class="author">
+                        <div class="avatar">RM</div>
+                        <div class="info">
+                            <div class="name" data-i18n="test2_name">Raharinoro Marie</div>
+                            <div class="role" data-i18n="test2_role">DRH, BNI Madagascar</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="temoignages__card" data-reveal data-delay="240">
+                    <div class="stars">★★★★★</div>
+                    <p class="quote" data-i18n="test3_quote">"Grâce à 3W Consult, nous avons mis en place des tableaux de bord performants qui nous permettent de piloter efficacement notre activité."</p>
+                    <div class="author">
+                        <div class="avatar">AP</div>
+                        <div class="info">
+                            <div class="name" data-i18n="test3_name">Andriamaharo Pierre</div>
+                            <div class="role" data-i18n="test3_role">CEO, TELMA Group</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- contact -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="contact__grid">
+
+                <div class="contact__info" data-reveal>
+                    <span class="section-label" data-i18n="contact_label">Contactez-nous</span>
+                    <h2 data-i18n="contact_title">Parlons de votre projet</h2>
+                    <p data-i18n="contact_desc">Vous avez un projet de formation ou de conseil ? Contactez-nous et nous vous répondrons dans les 24 heures.</p>
+
+                    <div class="contact__items">
+
+                        <div class="contact__item">
+                            <div class="icon-wrap">
+                                <img src="images/phone-plus.png" alt="Téléphone" />
+                            </div>
+                            <div class="text">
+                                <div class="label" data-i18n="contact_phone_label">Téléphone</div>
+                                <div class="value" data-i18n="contact_phone">+261 34 00 000 00</div>
+                            </div>
+                        </div>
+
+                        <div class="contact__item">
+                            <div class="icon-wrap" style="background:linear-gradient(135deg,#FF6700,#ff8c40);">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            </div>
+                            <div class="text">
+                                <div class="label" data-i18n="contact_email_label">Email</div>
+                                <div class="value" data-i18n="contact_email">contact@3wconsult.mg</div>
+                            </div>
+                        </div>
+
+                        <div class="contact__item">
+                            <div class="icon-wrap" style="background:linear-gradient(135deg,#3A6EA5,#004E98);">
+                                <img src="images/postal-address.png" alt="Adresse" />
+                            </div>
+                            <div class="text">
+                                <div class="label" data-i18n="contact_addr_label">Adresse</div>
+                                <div class="value" data-i18n="contact_addr">Antananarivo, Madagascar</div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="contact__form" data-reveal data-delay="150">
+                    <form class="contact__form-el" novalidate>
+
+                        <div class="contact__group">
+                            <label data-i18n="form_name">Nom complet</label>
+                            <input type="text" data-i18n-placeholder="form_name" placeholder="Nom complet" required />
+                        </div>
+
+                        <div class="contact__group">
+                            <label data-i18n="form_email_f">Adresse email</label>
+                            <input type="email" data-i18n-placeholder="form_email_f" placeholder="Adresse email" required />
+                        </div>
+
+                        <div class="contact__group">
+                            <label data-i18n="form_subject">Sujet</label>
+                            <select>
+              <option value="formation">Formation</option>
+              <option value="conseil">Conseil</option>
+              <option value="audit">Audit</option>
+              <option value="autre">Autre</option>
+            </select>
+                        </div>
+
+                        <div class="contact__group">
+                            <label data-i18n="form_msg">Votre message</label>
+                            <textarea data-i18n-placeholder="form_msg" placeholder="Votre message" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            <span data-i18n="form_send">Envoyer le message</span>
+          </button>
+
+                    </form>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer__grid">
+
+                <div class="footer__brand">
+                    <img src="images/logo.png" alt="3W Consult" />
+                    <p data-i18n="footer_desc">Cabinet de conseil et de formation spécialisé en gestion d'entreprise et performance organisationnelle.</p>
+                    <div class="footer__socials">
+                        <a href="#" aria-label="LinkedIn" title="LinkedIn">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+                        </a>
+                        <a href="#" aria-label="Facebook" title="Facebook">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+                        </a>
+                        <a href="#" aria-label="Twitter" title="Twitter">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+                        </a>
+                        <a href="#" aria-label="YouTube" title="YouTube">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.4a2.78 2.78 0 001.95-1.97A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#0d1b2a"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer__col">
+                    <h4 data-i18n="footer_links">Liens rapides</h4>
+                    <ul>
+                        <li><a href="#hero" data-i18n="nav_home">Accueil</a></li>
+                        <li><a href="#about" data-i18n="nav_about">À propos</a></li>
+                        <li><a href="#formations" data-i18n="nav_formations">Formations</a></li>
+                        <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div class="footer__col">
+                    <h4 data-i18n="footer_services">Services</h4>
+                    <ul>
+                        <li><a href="#services" data-i18n="svc1_title">Power BI</a></li>
+                        <li><a href="#services" data-i18n="svc2_title">Sage Compta</a></li>
+                        <li><a href="#services" data-i18n="svc3_title">Sage Paie</a></li>
+                        <li><a href="#services" data-i18n="svc4_title">Gescom</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="footer__col">
+                    <h4 data-i18n="footer_contact_col">Contact</h4>
+                    <ul>
+                        <li><a href="tel:+261340000000" data-i18n="contact_phone">+261 34 00 000 00</a></li>
+                        <li><a href="mailto:contact@3wconsult.mg" data-i18n="contact_email">contact@3wconsult.mg</a></li>
+                        <li><a href="#map" data-i18n="contact_addr">Antananarivo, Madagascar</a></li>
+                    </ul>
+                </div>
+
+                <!-- MAP -->
+                <div class="footer__map">
+                    <h4 data-i18n="map_title">Localisation</h4>
+                    <div class="footer__map-container">
+                        <iframe title="3W Consult — Localisation" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3784.7!2d47.5140!3d-18.9100!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x21f07dc7c8f4a02b%3A0x2da22df6d06e88f4!2sAntananarivo%2C+Madagascar!5e0!3m2!1sfr!2smg!4v1617000000000!5m2!1sfr!2smg"
+                            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Bottom bar -->
+            <div class="footer__bottom">
+                <p>© 2025 3W Consult. <span data-i18n="footer_rights">Tous droits réservés.</span></p>
+                <p>
+                    <a href="#" data-i18n="footer_privacy">Politique de confidentialité</a> &nbsp;·&nbsp; à Madagascar
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast">Message envoyé avec succès !</div>
+
+    <button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Retour en haut" style="position:fixed;bottom:2rem;left:2rem;width:44px;height:44px;background:var(--primary);color:#fff;border:none;border-radius:50%;cursor:pointer;display:none;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(0,0,0,0.2);font-size:1.1rem;z-index:999;transition:opacity 0.3s;">
+  ↑
+</button>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script>
+        // Back to top visibility
+        window.addEventListener('scroll', () => {
+            const btn = document.getElementById('back-top');
+            btn.style.display = window.scrollY > 500 ? 'flex' : 'none';
+        }, {
+            passive: true
+        });
+
+        // Show CTA button in navbar after scroll
+        window.addEventListener('scroll', () => {
+            const ctaBtn = document.getElementById('nav-cta-btn');
+            if (ctaBtn) {
+                if (window.scrollY > 300 && window.innerWidth > 992) {
+                    ctaBtn.style.display = 'inline-flex';
+                } else {
+                    ctaBtn.style.display = 'none';
+                }
+            }
+        }, {
+            passive: true
+        });
+    </script>
+
+</body>
+
+</html>

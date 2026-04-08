@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Details de la formation | 3W Consult</title>
+    <link rel="icon" type="image/png" href="logo/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <nav class="navbar" id="navbar">
+   
+        
+    </nav> <div class="container">
+        <div class="navbar__inner">
+            <a href="index.html#formations" class="navbar__logo">
+                <img src="logo/logo.png" alt="3W Consult Logo" />
+            </a>
+            <div class="navbar__right">
+                <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Activer le theme sombre" title="Theme">
+                        <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+                            <circle cx="12" cy="12" r="4"></circle>
+                            <path d="M12 2v2.2M12 19.8V22M4.9 4.9l1.5 1.5M17.6 17.6l1.5 1.5M2 12h2.2M19.8 12H22M4.9 19.1l1.5-1.5M17.6 6.4l1.5-1.5"></path>
+                        </svg>
+                        <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21 14.3A8.5 8.5 0 1 1 9.7 3a7 7 0 1 0 11.3 11.3z"></path>
+                        </svg>
+                    </button>
+                <a href="index.html#formations" class="btn btn-secondary">Retour aux formations</a>
+                <a href="index.html#contact" class="btn btn-primary">Prendre RDV</a>
+        </div>
+        </div>
+        </div>
+    </nav>
+
+    <main class="detail-page">
+        <div class="container">
+            <article class="detail__card">
+                <section class="detail__hero">
+                    <img id="detail-image" src="formations/formation-01.jpeg" alt="Formation" />
+                    <div>
+                        <span class="detail__badge" id="detail-format">Presentiel</span>
+                        <h1 class="detail__title" id="detail-title">Formation professionnelle</h1>
+                        <p class="detail__desc" id="detail-description">Description de la formation.</p>
+                        <div class="detail__meta">
+                            <span id="detail-duration">Duree: 3 jours</span>
+                            <span id="detail-level">Niveau: Intermediaire</span>
+                            <span id="detail-rating">Note: 4.8/5</span>
+                        </div>
+                        <div class="detail__actions">
+                            <a href="index.html#contact" class="btn btn-primary">Demander cette formation</a>
+                            <a href="index.html#formations" class="btn btn-secondary">Voir les autres formations</a>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="detail__body">
+                    <div class="detail__block">
+                        <h3>Objectifs de la formation</h3>
+                        <ul id="detail-objectives"></ul>
+                    </div>
+                    <div class="detail__block">
+                        <h3>Programme</h3>
+                        <ul id="detail-program"></ul>
+                    </div>
+                </section>
+            </article>
+        </div>
+    </main>
+
+    <script src="js/formation-details.js"></script>
+</body>
+
+</html>
