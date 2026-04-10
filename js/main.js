@@ -466,6 +466,85 @@ const observer = new IntersectionObserver((entries) => {
 revealEls.forEach(el => observer.observe(el));
 
 // =====================
+// FORMATIONS CAROUSEL
+// =====================
+function initFormationsCarousel() {
+    const track = document.getElementById('formations-track');
+    const dotsContainer = document.getElementById('formations-dots');
+    const prevBtn = document.querySelector('.formations__nav--prev');
+    const nextBtn = document.querySelector('.formations__nav--next');
+
+    if (!track || !dotsContainer || !prevBtn || !nextBtn) return;
+
+    const cards = Array.from(track.querySelectorAll('.formations__card'));
+    if (!cards.length) return;
+
+    let pages = 1;
+
+    const getStep = () => {
+        if (cards.length < 2) return cards[0].offsetWidth;
+        return cards[1].offsetLeft - cards[0].offsetLeft;
+    };
+
+    const getVisibleCount = () => {
+        const step = getStep();
+        if (!step) return 1;
+        return Math.max(1, Math.round(track.clientWidth / step));
+    };
+
+    const updatePagesAndDots = () => {
+        const visible = getVisibleCount();
+        pages = Math.max(1, cards.length - visible + 1);
+
+        dotsContainer.innerHTML = '';
+        for (let i = 0; i < pages; i += 1) {
+            const dot = document.createElement('button');
+            dot.type = 'button';
+            dot.className = 'formations__dot';
+            dot.setAttribute('aria-label', `Aller a la page ${i + 1}`);
+            dot.addEventListener('click', () => {
+                const step = getStep();
+                track.scrollTo({ left: i * step, behavior: 'smooth' });
+            });
+            dotsContainer.appendChild(dot);
+        }
+
+        syncControls();
+    };
+
+    const syncControls = () => {
+        const step = getStep();
+        const maxScroll = Math.max(0, (pages - 1) * step);
+        const current = Math.min(maxScroll, Math.max(0, track.scrollLeft));
+        const index = step ? Math.round(current / step) : 0;
+
+        prevBtn.disabled = index <= 0;
+        nextBtn.disabled = index >= pages - 1;
+
+        dotsContainer.querySelectorAll('.formations__dot').forEach((dot, i) => {
+            dot.classList.toggle('is-active', i === index);
+        });
+    };
+
+    prevBtn.addEventListener('click', () => {
+        const step = getStep();
+        track.scrollBy({ left: -step, behavior: 'smooth' });
+    });
+
+    nextBtn.addEventListener('click', () => {
+        const step = getStep();
+        track.scrollBy({ left: step, behavior: 'smooth' });
+    });
+
+    track.addEventListener('scroll', syncControls, { passive: true });
+    window.addEventListener('resize', updatePagesAndDots);
+
+    updatePagesAndDots();
+}
+
+initFormationsCarousel();
+
+// =====================
 // CONTACT FORM
 // =====================
 const form = document.querySelector('.contact__form-el');
